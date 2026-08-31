@@ -31,7 +31,11 @@ class TaskList:
                 }))  
             self.logger.add_log(f"Success - file [ {self.__file_path} ] was created\n") 
 
-    def update_json(self,tasks:list=[],count:int=0):
+    def update_json(self,tasks:list,count:int=0):
+
+        if tasks == None:
+            tasks = []
+
         task_list = []
 
         for task in tasks:            
